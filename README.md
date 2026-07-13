@@ -57,7 +57,6 @@ Portfolio/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
-└── assets/
 ```
 
 ---
