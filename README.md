@@ -76,7 +76,7 @@ Portfolio/
 ## 🤝 Connect With Me
 
 * GitHub: https://github.com/Prabhleen11
-* LinkedIn: *(Add your LinkedIn profile here)*
+* LinkedIn: https://linkedin.com/in/prabhleen-kaur-516208290
 * Email: [prabhleenk350@gmail.com](mailto:prabhleenk350@gmail.com)
 
 ---
